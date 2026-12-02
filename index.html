@@ -445,11 +445,11 @@
       }
 
       const mensaje = encodeURIComponent(
-        `Hola! Quiero mas informacion \nREF: ${ref}`
+        Hola! Quiero mas informacion \nREF: ${ref}
       );
 
       // Redirección directa al número que le tocó en el rotador
-      window.location.href = `https://api.whatsapp.com/send?phone=${numeroSeleccionado}&text=${mensaje}`;
+      window.location.href = https://api.whatsapp.com/send?phone=${numeroSeleccionado}&text=${mensaje};
     }
 
     // CONTADOR REGRESIVO (10 minutos)
@@ -473,7 +473,7 @@
         let minutos = Math.floor(tiempoRestante / 60);
         let segundos = tiempoRestante % 60;
 
-        display.textContent = `${minutos.toString().padStart(2, '0')}:${segundos.toString().padStart(2, '0')}`;
+        display.textContent = ${minutos.toString().padStart(2, '0')}:${segundos.toString().padStart(2, '0')};
       }, 1000);
     }
 
